@@ -12,3 +12,5 @@ This Django app will run in a Docker environment follow the steps to run the app
 Following this steps you should have the app running on docker. Try it with localhost:8000 
 
 Note: DB is not configured yet.
+
+To run commands with docker-compose use the following command: docker-compose run --rm app sh -c " ** in here the python command ** " (example: docker-compose run --rm app sh -c "python manage.py test"
